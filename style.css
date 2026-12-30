@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--rose:#b76e79;
+    --rose-dark:#914d59;--blush:#f8e7e9;--cream:
+    #fffaf8;--ink:#292323;--muted:#746b6b;--line:
+    #eadcdd;--white:#fff}
+*{box-sizing:border-box;margin:0;
+    padding:0}html{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;
+    background:var(--cream);
+    color:var(--ink);line-height:1.65}a{color:inherit;
+    text-decoration:none}img{display:block;max-width:100%}
+header{height:auto;min-height:78px;
+    padding:16px 7%;display:flex;align-items
+    :center;justify-content:space-between;gap:
+    22px;background:#fff;position:sticky;top:
+    0;z-index:10;
+    box-shadow:0 4px 22px #38262a0c}
+    .logo{font-family:'Playfair Display',
+        serif;font-size:27px;font-weight:700;white-space:nowrap}
+        .logo span{color:var(--rose)}
+        nav{display:flex;gap:25px;
+         align-items:center;flex-wrap:wrap}nav a{font-size:14px;font-weight:700;
+        color:#51484a;transition:
+        .2s}nav a:hover,nav a.active{color:var(--rose)}
+.btn{display:inline-flex;justify-content:center;align-items
+    :center;border:0;background:var(--rose);color:
+    white;padding:13px 24px;border-radius:4px;font-weight:700;
+    cursor:pointer;transition:.2s} .btn:hover{background:var(--rose-dark);
+        transform:translateY(-1px)}.btn-outline{background:transparent;color:
+            var(--rose);border:1px solid var(--rose)}.btn-outline:hover{color:white}
+.hero{min-height:610px;display:flex;align-items:center;padding:
+    70px 8%;background:linear-gradient(90deg,
+    rgba(31,20,22,.68),
+    rgba(31,20,22,.08)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-content{max-width:610px;color:white}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700;color:#eab7bf}.hero h1,.page-banner h1{font:600 clamp(38px,5vw,64px)/1.12 'Playfair Display',serif;margin:14px 0 20px}.hero p{font-size:18px;max-width:500px;margin-bottom:28px;color:#fff}
+.section{padding:78px 7%}
+.section-heading{text-align:center;
+    margin:0 auto 38px;max-width:650px}
+    .section-heading h2{font:600 clamp(30px,4vw,42px) 
+        'Playfair Display',serif;margin-bottom:8px}
+        .section-heading p,.muted{color:var(--muted)}
+        .category-grid,.product-grid,
+        .feature-grid{display:grid;grid-template-columns:
+            repeat(3,minmax(0,1fr));gap:25px}
+            .category-card,.product-card{background:
+            #fff;overflow:hidden;box-shadow:
+            0 8px 28px #38262a0b;border:1px solid #f0e7e7}
+            .category-card img{width:100%;height:340px;
+            object-fit:cover;
+            transition:transform .4s}
+            .category-card:hover img,
+            .product-card:hover 
+            img{transform:scale(1.035)}
+            .category-card>div{padding:19px 22px 23px}
+            .category-card h3,
+            .product-card h3{font:600 21px 'Playfair Display',serif;margin-bottom:5px}
+            .text-link{color:var(--rose-dark);font-weight:700;font-size:14px}
+           .page-banner{background:var(--blush);text-align:center;padding:64px 20px}
+           .page-banner h1{font-size:42px;color:var(--rose-dark);margin:0 0 8px}
+           .page-banner p{color:#66585a}
+           .product-card{padding-bottom:20px}
+           .product-card img{height:330px;width:100%;object-fit:
+          cover;transition:transform .4s}.product-card 
+          .details{padding:16px 18px 0}.price{font-weight:700;color:
+        var(--rose-dark);margin:7px 0 14px}.product-card
+         .btn{padding:10px 17px;font-size:13px}
+       .search-row{max-width:650px;margin: 0 auto 32px;display:flex;gap:10px}
+       .search-row input{flex:1}
+    .field,input,textarea,select{font:inherit}input,textarea,
+    select{width:100%;padding:14px 15px;border:1px solid var(--line);background:
+        white;border-radius:4px;outline:none}input:focus,
+        textarea:focus{border-color:var(--rose)}textarea{min-height:145px;resize:vertical}
+.about-layout,.contact-layout,.product-layout{display
+    :grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-layout img,.product-layout img{width:100%;height:490px;object-fit:cover}
+    .about-copy h2,.contact-copy h2,.product-copy h1{font:600 36px 
+        'Playfair Display',serif;margin-bottom:16px}.about-copy p,
+        .contact-copy p,.product-copy p{color:var(--muted);margin-bottom:17px}
+        .soft-panel{background:var(--blush);padding:48px;text-align:center}
+        .soft-panel h2{font:600 32px 'Playfair Display',serif;color:var(--rose-dark);
+            margin-bottom:12px}
+.contact-layout{align-items:start}
+.contact-copy{padding:25px 0}
+.contact-copy h3{margin:24px 0 4px;font-size:15px}
+.contact-form{background:#fff;padding:30px;box-shadow:0 8px 30px #38262a0b}
+.contact-form h2{font:600 28px 'Playfair Display',serif;margin-bottom:20px}
+.contact-form form{display:grid;gap:14px}.status{font-size:14px;font-weight:600;margin-top:10px}
+.auth-wrap{min-height:70vh;display:grid;place-items:center;padding:55px 20px;
+    background:linear-gradient(135deg,#f8e7e9,#fffaf8)}
+    .auth-card{width:min(100%,460px);background:white;padding:
+        36px;box-shadow:0 10px 35px #38262a12}
+        .auth-card h1{font:600 34px 
+            'Playfair Display',serif;margin-bottom:6px}
+        .auth-card form{display:grid;gap:15px;margin:22px 0}
+        .auth-card label{font-size:13px;font-weight:700;display:grid;gap:6px}
+footer{background:var(--ink);color:#eee;text-align
+    :center;padding:42px 20px}footer h2{font:600 27px 'Playfair Display',serif;
+        color:#e4a5ae;margin-bottom:6px}footer p{font-size:13px;color:#c9bfc0;margin:5px}
+.product-layout{align-items:start}.product-copy{padding:28px 0}
+.product-copy h1{font-size:38px}.product-copy .price{font-size:23px}
+.product-copy ul{padding-left:20px;color:var(--muted);margin:18px 0 25px}
+.product-copy li{margin:5px 0}
+@media(max-width:850px){header{align-items:flex-start;
+    flex-direction:column}nav{gap:14px}.hero{min-height:520px}
+    .category-grid,.product-grid,.feature-grid{grid-template-columns
+        :repeat(2,minmax(0,1fr))}.about-layout,
+        .contact-layout,.product-layout{grid-template-columns:1fr;gap:28px}
+        .about-layout img,.product-layout img{height:380px}}
+@media(max-width:560px){header{padding:14px 5%}
+.logo{font-size:24px}nav{gap:10px 15px}nav a{font-size:12px}
+.hero{min-height:490px;padding:50px 7%}
+.hero h1{font-size:40px}
+.section{padding:55px 6%}
+.category-grid,.product-grid,
+.feature-grid{grid-template-columns:1fr}
+.category-card img,.product-card img{height:350px}
+.page-banner{padding:48px 15px}.page-banner h1{font-size:34px}
+.contact-form{padding:22px}.search-row{display:block}
+.search-row input{margin-bottom:10px}}
+
+/* COLLECTION PAGE */
+
+.collection-banner {
+    background: #f8e7e9;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.collection-banner h1 {
+    color: #a65d69;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.collection-section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.collection-section h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+#searchDress {
+    width: 60%;
+    padding: 14px;
+    border: 1px solid #b76e79;
+    border-radius: 5px;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dress-card {
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 25px;
+}
+
+.dress-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.dress-card h3 {
+    margin: 18px 0 10px;
+}
+
+.dress-card p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.dress-card a {
+    background: #b76e79;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #searchDress {
+        width: 100%;
+    }
+}
+ 
